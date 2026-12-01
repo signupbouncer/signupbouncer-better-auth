@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.3.1
+
+Nothing in how the plugin behaves has changed since 0.3.0: this release updates links and install instructions. The link
+to the setup guide and the npm package's links to the repository and issue tracker point to their current addresses, and
+the README's Deno install command now works in Next.js, where the old one left the build unable to find the plugin.
 
 - The README and the module docs link the setup guide at its new address,
   https://signupbouncer.com/integrations/better-auth. The old address still redirects there.
